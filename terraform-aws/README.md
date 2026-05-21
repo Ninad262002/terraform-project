@@ -217,20 +217,6 @@ After a successful `terraform apply`, the following values are displayed:
 
 ---
 
-## Day 9 — Learning Progress
-
-This project is part of a 30-day Terraform learning challenge. By Day 9, this infrastructure covers:
-
-- Custom VPC with CIDR planning
-- Multi-subnet architecture (public + private)
-- Internet Gateway and Route Table association
-- Dynamic resource creation with `for_each`
-- EC2 provisioning with security groups
-- S3 with versioning
-- Remote state management with locking
-
----
-
 ## Author
 
-Ninad · Terraform 30-Day Challenge
+Ninad Mahure
